@@ -1,0 +1,24 @@
+{
+  "name": "potterapi-master",
+  "version": "1.0.0",
+  "description": "This project allows you to dive into magical world of Harry Potter Sort yourself, explore spells and level up by reading quotes full of wisdom! ### Prerequisites 1. Installed [NodeJS](https://nodejs.org/en/)",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faitjaroslav-byte/PotterAPI-skoleni.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faitjaroslav-byte/PotterAPI-skoleni/issues"
+  },
+  "homepage": "https://github.com/faitjaroslav-byte/PotterAPI-skoleni#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2"
+  }
+}
